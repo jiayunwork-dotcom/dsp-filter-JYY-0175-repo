@@ -21,7 +21,7 @@ func Compute(b, a, freq []float64) (*Result, error) {
 	res.Phase = make([]float64, len(freq))
 	raw := make([]float64, len(freq))
 	for i, f := range freq {
-		h := Evaluate(b, a, 2*f)
+		h := Evaluate(b, a, f)
 		res.MagnitudeDB[i] = MagnitudeDB(h)
 		raw[i] = Phase(h)
 	}

@@ -24,7 +24,7 @@ func DesignIIR(spec *DesignSpec) (b, a []float64, err error) {
 }
 
 func Prewarp(fc float64) float64 {
-	return math.Tan(math.Pi * fc)
+	return 2 * math.Tan(math.Pi*fc)
 }
 
 func analogButterworth(n int, omega float64) []complex128 {
